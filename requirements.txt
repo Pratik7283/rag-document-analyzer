@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+langchain-ai21
+ai21
+faiss-cpu
+sentence-transformers
+pdfplumber
+python-dotenv
